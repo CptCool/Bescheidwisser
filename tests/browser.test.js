@@ -23,9 +23,12 @@ before(async () => {
     a.writeHead(200, { "Content-Type": { html: "text/html", js: "text/javascript", css: "text/css" }[name.split(".").pop()] }).end(fs.readFileSync(path.join(WURZEL, name)));
   });
   await new Promise(r => server.listen(0, "127.0.0.1", r));
-  kind = spawn(programm, ["--headless=new", "--remote-debugging-port=0", `--user-data-dir=${profil}`, "--no-first-run", "--no-default-browser-check", "--use-mock-keychain", "--password-store=basic", ...(process.env.CI ? ["--no-sandbox"] : []), "about:blank"], { stdio: "ignore" });
+  kind = spawn(programm, ["--headless=new", "--remote-debugging-port=0", `--user-data-dir=${profil}`, "--no-first-run", "--no-default-browser-check", "--use-mock-keychain", "--password-store=basic", ...(process.env.CI ? ["--no-sandbox", "--disable-gpu", "--disable-dev-shm-usage"] : []), "about:blank"], { stdio: ["ignore", "ignore", "pipe"] });
+  let ausgabe = "";
+  kind.stderr.on("data", d => { ausgabe = (ausgabe + d).slice(-2000); });
   const port = path.join(profil, "DevToolsActivePort");
-  for (let i = 0; i < 150 && !(fs.existsSync(port) && fs.readFileSync(port, "utf8").includes("\n")); i++) await warte(100);
+  for (let i = 0; i < 600 && kind.exitCode === null && !(fs.existsSync(port) && fs.readFileSync(port, "utf8").includes("\n")); i++) await warte(100);
+  assert.ok(fs.existsSync(port), `Der Browser startet nicht (${programm}, Ende: ${kind.exitCode}):\n${ausgabe}`);
   const [p, pfad] = fs.readFileSync(port, "utf8").trim().split("\n");
   ws = new WebSocket(`ws://127.0.0.1:${p}${pfad}`);
   await new Promise((ok, nein) => { ws.onopen = ok; ws.onerror = nein; });
@@ -134,7 +137,9 @@ test("Bedienung mit echtem Ordnerzugriff, alle Bescheidtypen", { skip, timeout: 
   });
 
   await t.test("Nach dem Neuladen ist alles da", async () => {
+    await p.js(() => { window.vorher = true; });
     await p.s("Page.reload");
+    for (let i = 0; i < 100 && await p.js(() => window.vorher ?? false).catch(() => true); i++) await warte(50); // erst die neue Seite prüfen, nicht die alte
     await p.sichtbar("Neuer Bescheid");
     await p.klick("Alle", `${faelle.length} Einträge`);
     assert.equal(await p.js(() => document.querySelectorAll(".hinweis.fehler").length), 0);
