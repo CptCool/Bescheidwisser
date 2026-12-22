@@ -1,4 +1,4 @@
-// node tests/test.js  (ohne Abhängigkeiten, Node 20+)
+// Grundlagen. Alle Tests: node --test (siehe docs/Testprozedur.md)
 const assert = require("node:assert/strict"), fs = require("node:fs"), { test } = require("node:test");
 for (const f of ["schrift", "pdf", "kern", "layout", "muster", "ablage"]) require(`../app/${f}.js`);
 const BW = globalThis.BW;
