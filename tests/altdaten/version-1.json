@@ -1,0 +1,881 @@
+{
+ "bescheidarten": [
+  {
+   "schema": 1,
+   "rev": 1,
+   "briefkopfId": "musterhausen",
+   "nummernformat": "{{jahr}}-{{lfd}}",
+   "fristTage": "28",
+   "schriftgrad": "10.5",
+   "nullzeilen": false,
+   "rechtsbehelf": "Gegen diesen Bescheid kann innerhalb eines Monats nach seiner Bekanntgabe Klage beim Verwaltungsgericht Musterstadt, Gerichtsweg 1, 00000 Musterstadt, schriftlich oder zur Niederschrift des Urkundsbeamten der Geschäftsstelle erhoben werden.\n\nDie Klage kann auch als elektronisches Dokument nach Maßgabe des § 55a der Verwaltungsgerichtsordnung (VwGO) und der Elektronischer-Rechtsverkehr-Verordnung (ERVV) erhoben werden. Eine einfache E-Mail genügt nicht. Für Rechtsanwältinnen und Rechtsanwälte, Behörden und juristische Personen des öffentlichen Rechts gilt die Nutzungspflicht nach § 55d VwGO.",
+   "rechtsbehelfGeprueft": "",
+   "mails": [
+    {
+     "name": "An die Buchhaltung",
+     "an": "buchhaltung@musterhausen.example",
+     "cc": "",
+     "betreff": "{{bescheidart}} {{nummer}}, Kassenzeichen {{kassenzeichen}}",
+     "text": "Guten Tag,\n\nanbei der Gebührenbescheid {{nummer}} vom {{datum}} zur Sollstellung.\n\nEmpfänger: {{empfaenger_name}}\nBetrag: {{summe}}\nFällig am: {{frist}}\nKassenzeichen: {{kassenzeichen}}\n\nFreundliche Grüße\n{{bearbeiter}}"
+    },
+    {
+     "name": "An Empfänger",
+     "an": "{{empfaenger_email}}",
+     "cc": "",
+     "betreff": "Gebührenbescheid {{nummer}} der {{behoerde}}",
+     "text": "{{briefanrede}}\n\nanbei erhalten Sie den Gebührenbescheid {{nummer}} vom {{datum}}.\n\nFreundliche Grüße\n{{bearbeiter}}\n{{behoerde}}"
+    }
+   ],
+   "aktenzeichen": "Brandschauakte",
+   "kassenzeichen": "",
+   "id": "brandverhuetungsschau",
+   "name": "Brandverhütungsschau",
+   "felder": [
+    {
+     "key": "objekt",
+     "label": "Objekt / Betrieb",
+     "typ": "text",
+     "pflicht": true,
+     "standard": ""
+    },
+    {
+     "key": "objektadresse",
+     "label": "Adresse des Objekts",
+     "typ": "text",
+     "pflicht": true,
+     "standard": ""
+    },
+    {
+     "key": "schaudatum",
+     "label": "Datum der Brandverhütungsschau",
+     "typ": "datum",
+     "pflicht": true,
+     "standard": ""
+    }
+   ],
+   "positionen": [
+    {
+     "key": "p1",
+     "gruppe": "Gebühren Kreis",
+     "rechtsgrundlage": "§ 3 Abs. 1 der Gebührensatzung Brandverhütungsschau",
+     "bezeichnung": "Brandschau / Nachschau einschließlich Vor- und Nachbereitung",
+     "satz": "46,00",
+     "satzMenge": "60",
+     "einheit": "Min.",
+     "takt": "0",
+     "vorgabe": ""
+    },
+    {
+     "key": "p2",
+     "gruppe": "Gebühren Kreis",
+     "rechtsgrundlage": "§ 3 Abs. 1 der Gebührensatzung Brandverhütungsschau",
+     "bezeichnung": "Gefahrene Kilometer",
+     "satz": "0,35",
+     "satzMenge": "1",
+     "einheit": "km",
+     "takt": "0",
+     "vorgabe": ""
+    },
+    {
+     "key": "p3",
+     "gruppe": "Gebühren Gemeinde",
+     "rechtsgrundlage": "§ 3 Abs. 2 der Gebührensatzung Brandverhütungsschau",
+     "bezeichnung": "Vorbereitung / Nachbereitung",
+     "satz": "20,00",
+     "satzMenge": "30",
+     "einheit": "Min.",
+     "takt": "30",
+     "vorgabe": "30"
+    },
+    {
+     "key": "p4",
+     "gruppe": "Gebühren Gemeinde",
+     "rechtsgrundlage": "§ 3 Abs. 2 der Gebührensatzung Brandverhütungsschau",
+     "bezeichnung": "Nachkontrolle",
+     "satz": "40,00",
+     "satzMenge": "60",
+     "einheit": "Min.",
+     "takt": "60",
+     "vorgabe": ""
+    }
+   ],
+   "text": "# Gebührenbescheid\n> aus Anlass der Durchführung der Brandverhütungsschau\n\n{{briefanrede}}\n\naufgrund § 26 des Gesetzes über den Brandschutz, die Hilfeleistung und den Katastrophenschutz (BHKG) wurde in Ihrem Objekt {{objekt}}, {{objektadresse}}, am {{schaudatum}} eine Brandverhütungsschau durchgeführt.\n\nEntsprechend der Satzung der Gemeinde Musterhausen über die Erhebung von Gebühren für die Durchführung der Brandverhütungsschau werden die nachfolgend aufgeführten Gebühren berechnet:\n\n{{gebuehrentabelle}}\n\nSomit ist von Ihnen eine Gebühr in Höhe von insgesamt **{{summe}}** zu entrichten, die hiermit festgesetzt wird. Der Betrag ist bis zum **{{frist}}** auf eines der unten genannten Konten der Gemeindekasse unter Angabe des folgenden Kassenzeichens zu überweisen:\n\n> **{{kassenzeichen}}**\n\n## Rechtsbehelfsbelehrung\n\n{{rechtsbehelf}}\n\nMit freundlichen Grüßen\nIm Auftrag\n\n\n\n{{bearbeiter}}",
+   "geaendertAm": "2026-12-22T15:33:11.926Z",
+   "geaendertVon": "A. Amtsmann"
+  },
+  {
+   "schema": 1,
+   "rev": 1,
+   "briefkopfId": "musterhausen",
+   "nummernformat": "{{jahr}}-{{lfd}}",
+   "fristTage": "14",
+   "schriftgrad": "10.5",
+   "nullzeilen": false,
+   "rechtsbehelf": "Gegen diesen Bescheid kann innerhalb eines Monats nach seiner Bekanntgabe Klage beim Verwaltungsgericht Musterstadt, Gerichtsweg 1, 00000 Musterstadt, schriftlich oder zur Niederschrift des Urkundsbeamten der Geschäftsstelle erhoben werden.\n\nDie Klage kann auch als elektronisches Dokument nach Maßgabe des § 55a der Verwaltungsgerichtsordnung (VwGO) und der Elektronischer-Rechtsverkehr-Verordnung (ERVV) erhoben werden. Eine einfache E-Mail genügt nicht. Für Rechtsanwältinnen und Rechtsanwälte, Behörden und juristische Personen des öffentlichen Rechts gilt die Nutzungspflicht nach § 55d VwGO.",
+   "rechtsbehelfGeprueft": "",
+   "mails": [
+    {
+     "name": "An die Buchhaltung",
+     "an": "buchhaltung@musterhausen.example",
+     "cc": "",
+     "betreff": "{{bescheidart}} {{nummer}}, Kassenzeichen {{kassenzeichen}}",
+     "text": "Guten Tag,\n\nanbei der Gebührenbescheid {{nummer}} vom {{datum}} zur Sollstellung.\n\nEmpfänger: {{empfaenger_name}}\nBetrag: {{summe}}\nFällig am: {{frist}}\nKassenzeichen: {{kassenzeichen}}\n\nFreundliche Grüße\n{{bearbeiter}}"
+    },
+    {
+     "name": "An Empfänger",
+     "an": "{{empfaenger_email}}",
+     "cc": "",
+     "betreff": "Gebührenbescheid {{nummer}} der {{behoerde}}",
+     "text": "{{briefanrede}}\n\nanbei erhalten Sie den Gebührenbescheid {{nummer}} vom {{datum}}.\n\nFreundliche Grüße\n{{bearbeiter}}\n{{behoerde}}"
+    }
+   ],
+   "aktenzeichen": "",
+   "kassenzeichen": "",
+   "id": "sondernutzung",
+   "name": "Sondernutzung Straße",
+   "felder": [
+    {
+     "key": "zweck",
+     "label": "Zweck",
+     "typ": "auswahl",
+     "optionen": "Container, Gerüst, Umzug, Veranstaltung",
+     "pflicht": true,
+     "standard": "Container"
+    },
+    {
+     "key": "strasse",
+     "label": "Ort der Sondernutzung",
+     "typ": "text",
+     "pflicht": true,
+     "standard": ""
+    },
+    {
+     "key": "von",
+     "label": "Beginn",
+     "typ": "datum",
+     "pflicht": true,
+     "standard": ""
+    },
+    {
+     "key": "bis",
+     "label": "Ende",
+     "typ": "datum",
+     "pflicht": true,
+     "standard": ""
+    }
+   ],
+   "positionen": [
+    {
+     "key": "p1",
+     "gruppe": "",
+     "rechtsgrundlage": "",
+     "bezeichnung": "Verwaltungsgebühr für die Erlaubnis",
+     "satz": "35,00",
+     "satzMenge": "1",
+     "einheit": "Stück",
+     "takt": "0",
+     "vorgabe": "1"
+    },
+    {
+     "key": "p2",
+     "gruppe": "",
+     "rechtsgrundlage": "",
+     "bezeichnung": "Nutzung öffentlicher Verkehrsfläche",
+     "satz": "12,50",
+     "satzMenge": "7",
+     "einheit": "Tage",
+     "takt": "7",
+     "vorgabe": ""
+    }
+   ],
+   "text": "# Gebührenbescheid\n> für die Sondernutzung öffentlicher Verkehrsflächen\n\n{{briefanrede}}\n\nfür die Ihnen erlaubte Sondernutzung (Zweck: {{zweck}}) im Bereich {{strasse}} vom {{von}} bis zum {{bis}} werden nach der Sondernutzungssatzung der Gemeinde Musterhausen folgende Gebühren erhoben:\n\n{{gebuehrentabelle}}\n\nSomit ist von Ihnen eine Gebühr in Höhe von insgesamt **{{summe}}** zu entrichten, die hiermit festgesetzt wird. Der Betrag ist bis zum **{{frist}}** auf eines der unten genannten Konten der Gemeindekasse unter Angabe des folgenden Kassenzeichens zu überweisen:\n\n> **{{kassenzeichen}}**\n\n## Rechtsbehelfsbelehrung\n\n{{rechtsbehelf}}\n\nMit freundlichen Grüßen\nIm Auftrag\n\n\n\n{{bearbeiter}}",
+   "geaendertAm": "2026-12-22T15:33:11.926Z",
+   "geaendertVon": "A. Amtsmann"
+  },
+  {
+   "schema": 1,
+   "rev": 1,
+   "briefkopfId": "musterhausen",
+   "nummernformat": "{{jahr}}-{{lfd}}",
+   "fristTage": "14",
+   "schriftgrad": "10.5",
+   "nullzeilen": false,
+   "rechtsbehelf": "Gegen diesen Bescheid kann innerhalb eines Monats nach seiner Bekanntgabe Klage beim Verwaltungsgericht Musterstadt, Gerichtsweg 1, 00000 Musterstadt, schriftlich oder zur Niederschrift des Urkundsbeamten der Geschäftsstelle erhoben werden.\n\nDie Klage kann auch als elektronisches Dokument nach Maßgabe des § 55a der Verwaltungsgerichtsordnung (VwGO) und der Elektronischer-Rechtsverkehr-Verordnung (ERVV) erhoben werden. Eine einfache E-Mail genügt nicht. Für Rechtsanwältinnen und Rechtsanwälte, Behörden und juristische Personen des öffentlichen Rechts gilt die Nutzungspflicht nach § 55d VwGO.",
+   "rechtsbehelfGeprueft": "",
+   "mails": [
+    {
+     "name": "An die Buchhaltung",
+     "an": "buchhaltung@musterhausen.example",
+     "cc": "",
+     "betreff": "{{bescheidart}} {{nummer}}, Kassenzeichen {{kassenzeichen}}",
+     "text": "Guten Tag,\n\nanbei der Gebührenbescheid {{nummer}} vom {{datum}} zur Sollstellung.\n\nEmpfänger: {{empfaenger_name}}\nBetrag: {{summe}}\nFällig am: {{frist}}\nKassenzeichen: {{kassenzeichen}}\n\nFreundliche Grüße\n{{bearbeiter}}"
+    },
+    {
+     "name": "An Empfänger",
+     "an": "{{empfaenger_email}}",
+     "cc": "",
+     "betreff": "Gebührenbescheid {{nummer}} der {{behoerde}}",
+     "text": "{{briefanrede}}\n\nanbei erhalten Sie den Gebührenbescheid {{nummer}} vom {{datum}}.\n\nFreundliche Grüße\n{{bearbeiter}}\n{{behoerde}}"
+    }
+   ],
+   "aktenzeichen": "",
+   "kassenzeichen": "",
+   "id": "akteneinsicht",
+   "name": "Akteneinsicht und Kopien",
+   "felder": [
+    {
+     "key": "vorgang",
+     "label": "Vorgang",
+     "typ": "text",
+     "pflicht": true,
+     "standard": ""
+    },
+    {
+     "key": "antragsdatum",
+     "label": "Antrag vom",
+     "typ": "datum",
+     "pflicht": true,
+     "standard": ""
+    }
+   ],
+   "positionen": [
+    {
+     "key": "p1",
+     "gruppe": "",
+     "rechtsgrundlage": "",
+     "bezeichnung": "Bearbeitung des Antrags",
+     "satz": "14,00",
+     "satzMenge": "15",
+     "einheit": "Min.",
+     "takt": "15",
+     "vorgabe": ""
+    },
+    {
+     "key": "p2",
+     "gruppe": "",
+     "rechtsgrundlage": "",
+     "bezeichnung": "Kopien DIN A4",
+     "satz": "0,50",
+     "satzMenge": "1",
+     "einheit": "Stück",
+     "takt": "0",
+     "vorgabe": ""
+    },
+    {
+     "key": "p3",
+     "gruppe": "",
+     "rechtsgrundlage": "",
+     "bezeichnung": "Auslagen",
+     "satz": "1,00",
+     "satzMenge": "1",
+     "einheit": "€",
+     "takt": "0",
+     "vorgabe": ""
+    }
+   ],
+   "text": "# Gebührenbescheid\n> für Akteneinsicht und Kopien\n\n{{briefanrede}}\n\nauf Ihren Antrag vom {{antragsdatum}} haben Sie Einsicht in den Vorgang „{{vorgang}}“ erhalten. Nach der Verwaltungsgebührensatzung der Gemeinde Musterhausen werden folgende Gebühren erhoben:\n\n{{gebuehrentabelle}}\n\nSomit ist von Ihnen eine Gebühr in Höhe von insgesamt **{{summe}}** zu entrichten, die hiermit festgesetzt wird. Der Betrag ist bis zum **{{frist}}** auf eines der unten genannten Konten der Gemeindekasse unter Angabe des folgenden Kassenzeichens zu überweisen:\n\n> **{{kassenzeichen}}**\n\n## Rechtsbehelfsbelehrung\n\n{{rechtsbehelf}}\n\nMit freundlichen Grüßen\nIm Auftrag\n\n\n\n{{bearbeiter}}",
+   "geaendertAm": "2026-12-22T15:33:11.927Z",
+   "geaendertVon": "A. Amtsmann"
+  }
+ ],
+ "briefkoepfe": [
+  {
+   "schema": 1,
+   "rev": 1,
+   "id": "musterhausen",
+   "name": "Gemeinde Musterhausen",
+   "behoerde": "Gemeinde Musterhausen",
+   "ort": "Musterhausen",
+   "absenderzeile": "Gemeinde Musterhausen · Die Bürgermeisterin · Rathausplatz 1 · 00000 Musterhausen",
+   "kopftext": "",
+   "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MDAiIGhlaWdodD0iMjIwIiB2aWV3Qm94PSIwIDAgNjAwIDIyMCI+PHBhdGggZD0iTTIwIDE1aDE1MHYxMDVxMCA2MC03NSA5MHEtNzUtMzAtNzUtOTB6IiBmaWxsPSIjMWQ0ZDRmIi8+PHBhdGggZD0iTTU1IDE0NVY2NWw0MCA0MiA0MC00MnY4MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjE3Ii8+PHRleHQgeD0iMjAwIiB5PSIxMDAiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSI0OCIgZmlsbD0iIzFkNGQ0ZiI+R2VtZWluZGU8L3RleHQ+PHRleHQgeD0iMjAwIiB5PSIxNTUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSI0OCIgZmlsbD0iIzFkNGQ0ZiI+TXVzdGVyaGF1c2VuPC90ZXh0Pjwvc3ZnPg==",
+   "logoHoehe": "24",
+   "logoPosition": "rechts",
+   "infoblock": "Dienststelle: Ordnungsamt\nAktenzeichen: {{aktenzeichen}}\nAuskunft erteilt: {{bearbeiter}}\nZimmer Nr.: {{bearbeiter_zimmer}}\nTelefon: 00000/123-0\nDurchwahl: {{bearbeiter_durchwahl}}\nInternet: www.musterhausen.example\nE-Mail: {{bearbeiter_email}}",
+   "fusszeile": "Gemeindekasse Musterhausen:\nMusterbank | IBAN: DE00 0000 0000 0000 0000 01 | BIC: MUSTERXX001\nBeispielkasse | IBAN: DE00 0000 0000 0000 0000 02 | BIC: MUSTERXX002",
+   "geaendertAm": "2026-12-22T15:33:11.925Z",
+   "geaendertVon": "A. Amtsmann"
+  }
+ ],
+ "personen": [
+  {
+   "schema": 1,
+   "rev": 1,
+   "id": "amtsmann",
+   "name": "A. Amtsmann",
+   "zimmer": "007",
+   "durchwahl": "00000/123-45",
+   "email": "a.amtsmann@musterhausen.example",
+   "geaendertAm": "2026-12-22T15:33:11.926Z",
+   "geaendertVon": "A. Amtsmann"
+  }
+ ],
+ "entwuerfe": [
+  {
+   "schema": 1,
+   "id": "d1362470fc",
+   "rev": 1,
+   "status": "entwurf",
+   "artId": "brandverhuetungsschau",
+   "artName": "Brandverhütungsschau",
+   "datum": "2026-03-02",
+   "frist": "2026-03-30",
+   "aktenzeichen": "Brandschauakte",
+   "kassenzeichen": "4711/0815",
+   "empfaenger": {
+    "anrede": "Frau",
+    "name": "Erika Mustermann",
+    "zusatz": "",
+    "strasse": "Musterstraße 1",
+    "plz": "00000",
+    "ort": "Musterhausen",
+    "email": "erika@example.org",
+    "briefanrede": "Sehr geehrte Frau Mustermann,"
+   },
+   "felder": {
+    "objekt": "Gasthof Zum Löschteich",
+    "objektadresse": "Dorfstraße 5",
+    "schaudatum": "2026-12-01"
+   },
+   "mengen": {
+    "p1": {
+     "menge": "95"
+    },
+    "p2": {
+     "menge": "24"
+    },
+    "p3": {
+     "menge": "31"
+    },
+    "p4": {
+     "menge": ""
+    }
+   },
+   "verlauf": [],
+   "geaendertAm": "2026-12-22T15:33:12.509Z",
+   "geaendertVon": "A. Amtsmann"
+  }
+ ],
+ "bescheide": [
+  {
+   "schema": 1,
+   "id": "26d2aa2ed7",
+   "rev": 1,
+   "status": "festgesetzt",
+   "artId": "brandverhuetungsschau",
+   "artName": "Brandverhütungsschau",
+   "datum": "2026-12-17",
+   "frist": "2027-01-14",
+   "aktenzeichen": "Brandschauakte",
+   "kassenzeichen": "4711/0815",
+   "empfaenger": {
+    "anrede": "Frau",
+    "name": "Erika Mustermann",
+    "zusatz": "",
+    "strasse": "Musterstraße 1",
+    "plz": "00000",
+    "ort": "Musterhausen",
+    "email": "erika@example.org",
+    "briefanrede": "Sehr geehrte Frau Mustermann,"
+   },
+   "felder": {
+    "objekt": "Gasthof Zum Löschteich",
+    "objektadresse": "Dorfstraße 5",
+    "schaudatum": "2026-12-01"
+   },
+   "mengen": {
+    "p1": {
+     "menge": "95"
+    },
+    "p2": {
+     "menge": "24"
+    },
+    "p3": {
+     "menge": "31"
+    },
+    "p4": {
+     "menge": ""
+    }
+   },
+   "verlauf": [
+    {
+     "zeit": "2026-12-22T15:33:12.176Z",
+     "wer": "A. Amtsmann",
+     "was": "Festgesetzt"
+    }
+   ],
+   "geaendertAm": "2026-12-22T15:33:11.928Z",
+   "geaendertVon": "A. Amtsmann",
+   "lfd": 1,
+   "nummer": "2026-0001",
+   "summeCent": 12123,
+   "pdf": "Bescheid 2026-0001.pdf",
+   "sha256": "eed2a0aa268dc34d8806532f5208de03ff34b44ec216cf5c7beeab4cff366626",
+   "stand": {
+    "art": {
+     "schema": 1,
+     "rev": 1,
+     "briefkopfId": "musterhausen",
+     "nummernformat": "{{jahr}}-{{lfd}}",
+     "fristTage": "28",
+     "schriftgrad": "10.5",
+     "nullzeilen": false,
+     "rechtsbehelf": "Gegen diesen Bescheid kann innerhalb eines Monats nach seiner Bekanntgabe Klage beim Verwaltungsgericht Musterstadt, Gerichtsweg 1, 00000 Musterstadt, schriftlich oder zur Niederschrift des Urkundsbeamten der Geschäftsstelle erhoben werden.\n\nDie Klage kann auch als elektronisches Dokument nach Maßgabe des § 55a der Verwaltungsgerichtsordnung (VwGO) und der Elektronischer-Rechtsverkehr-Verordnung (ERVV) erhoben werden. Eine einfache E-Mail genügt nicht. Für Rechtsanwältinnen und Rechtsanwälte, Behörden und juristische Personen des öffentlichen Rechts gilt die Nutzungspflicht nach § 55d VwGO.",
+     "rechtsbehelfGeprueft": "",
+     "mails": [
+      {
+       "name": "An die Buchhaltung",
+       "an": "buchhaltung@musterhausen.example",
+       "cc": "",
+       "betreff": "{{bescheidart}} {{nummer}}, Kassenzeichen {{kassenzeichen}}",
+       "text": "Guten Tag,\n\nanbei der Gebührenbescheid {{nummer}} vom {{datum}} zur Sollstellung.\n\nEmpfänger: {{empfaenger_name}}\nBetrag: {{summe}}\nFällig am: {{frist}}\nKassenzeichen: {{kassenzeichen}}\n\nFreundliche Grüße\n{{bearbeiter}}"
+      },
+      {
+       "name": "An Empfänger",
+       "an": "{{empfaenger_email}}",
+       "cc": "",
+       "betreff": "Gebührenbescheid {{nummer}} der {{behoerde}}",
+       "text": "{{briefanrede}}\n\nanbei erhalten Sie den Gebührenbescheid {{nummer}} vom {{datum}}.\n\nFreundliche Grüße\n{{bearbeiter}}\n{{behoerde}}"
+      }
+     ],
+     "aktenzeichen": "Brandschauakte",
+     "kassenzeichen": "",
+     "id": "brandverhuetungsschau",
+     "name": "Brandverhütungsschau",
+     "felder": [
+      {
+       "key": "objekt",
+       "label": "Objekt / Betrieb",
+       "typ": "text",
+       "pflicht": true,
+       "standard": ""
+      },
+      {
+       "key": "objektadresse",
+       "label": "Adresse des Objekts",
+       "typ": "text",
+       "pflicht": true,
+       "standard": ""
+      },
+      {
+       "key": "schaudatum",
+       "label": "Datum der Brandverhütungsschau",
+       "typ": "datum",
+       "pflicht": true,
+       "standard": ""
+      }
+     ],
+     "positionen": [
+      {
+       "key": "p1",
+       "gruppe": "Gebühren Kreis",
+       "rechtsgrundlage": "§ 3 Abs. 1 der Gebührensatzung Brandverhütungsschau",
+       "bezeichnung": "Brandschau / Nachschau einschließlich Vor- und Nachbereitung",
+       "satz": "46,00",
+       "satzMenge": "60",
+       "einheit": "Min.",
+       "takt": "0",
+       "vorgabe": ""
+      },
+      {
+       "key": "p2",
+       "gruppe": "Gebühren Kreis",
+       "rechtsgrundlage": "§ 3 Abs. 1 der Gebührensatzung Brandverhütungsschau",
+       "bezeichnung": "Gefahrene Kilometer",
+       "satz": "0,35",
+       "satzMenge": "1",
+       "einheit": "km",
+       "takt": "0",
+       "vorgabe": ""
+      },
+      {
+       "key": "p3",
+       "gruppe": "Gebühren Gemeinde",
+       "rechtsgrundlage": "§ 3 Abs. 2 der Gebührensatzung Brandverhütungsschau",
+       "bezeichnung": "Vorbereitung / Nachbereitung",
+       "satz": "20,00",
+       "satzMenge": "30",
+       "einheit": "Min.",
+       "takt": "30",
+       "vorgabe": "30"
+      },
+      {
+       "key": "p4",
+       "gruppe": "Gebühren Gemeinde",
+       "rechtsgrundlage": "§ 3 Abs. 2 der Gebührensatzung Brandverhütungsschau",
+       "bezeichnung": "Nachkontrolle",
+       "satz": "40,00",
+       "satzMenge": "60",
+       "einheit": "Min.",
+       "takt": "60",
+       "vorgabe": ""
+      }
+     ],
+     "text": "# Gebührenbescheid\n> aus Anlass der Durchführung der Brandverhütungsschau\n\n{{briefanrede}}\n\naufgrund § 26 des Gesetzes über den Brandschutz, die Hilfeleistung und den Katastrophenschutz (BHKG) wurde in Ihrem Objekt {{objekt}}, {{objektadresse}}, am {{schaudatum}} eine Brandverhütungsschau durchgeführt.\n\nEntsprechend der Satzung der Gemeinde Musterhausen über die Erhebung von Gebühren für die Durchführung der Brandverhütungsschau werden die nachfolgend aufgeführten Gebühren berechnet:\n\n{{gebuehrentabelle}}\n\nSomit ist von Ihnen eine Gebühr in Höhe von insgesamt **{{summe}}** zu entrichten, die hiermit festgesetzt wird. Der Betrag ist bis zum **{{frist}}** auf eines der unten genannten Konten der Gemeindekasse unter Angabe des folgenden Kassenzeichens zu überweisen:\n\n> **{{kassenzeichen}}**\n\n## Rechtsbehelfsbelehrung\n\n{{rechtsbehelf}}\n\nMit freundlichen Grüßen\nIm Auftrag\n\n\n\n{{bearbeiter}}",
+     "geaendertAm": "2026-12-22T15:33:11.926Z",
+     "geaendertVon": "A. Amtsmann"
+    },
+    "kopf": {
+     "schema": 1,
+     "rev": 1,
+     "id": "musterhausen",
+     "name": "Gemeinde Musterhausen",
+     "behoerde": "Gemeinde Musterhausen",
+     "ort": "Musterhausen",
+     "absenderzeile": "Gemeinde Musterhausen · Die Bürgermeisterin · Rathausplatz 1 · 00000 Musterhausen",
+     "kopftext": "",
+     "logoHoehe": "24",
+     "logoPosition": "rechts",
+     "infoblock": "Dienststelle: Ordnungsamt\nAktenzeichen: {{aktenzeichen}}\nAuskunft erteilt: {{bearbeiter}}\nZimmer Nr.: {{bearbeiter_zimmer}}\nTelefon: 00000/123-0\nDurchwahl: {{bearbeiter_durchwahl}}\nInternet: www.musterhausen.example\nE-Mail: {{bearbeiter_email}}",
+     "fusszeile": "Gemeindekasse Musterhausen:\nMusterbank | IBAN: DE00 0000 0000 0000 0000 01 | BIC: MUSTERXX001\nBeispielkasse | IBAN: DE00 0000 0000 0000 0000 02 | BIC: MUSTERXX002",
+     "geaendertAm": "2026-12-22T15:33:11.925Z",
+     "geaendertVon": "A. Amtsmann"
+    },
+    "person": {
+     "schema": 1,
+     "rev": 1,
+     "id": "amtsmann",
+     "name": "A. Amtsmann",
+     "zimmer": "007",
+     "durchwahl": "00000/123-45",
+     "email": "a.amtsmann@musterhausen.example",
+     "geaendertAm": "2026-12-22T15:33:11.926Z",
+     "geaendertVon": "A. Amtsmann"
+    }
+   }
+  },
+  {
+   "schema": 1,
+   "id": "94861dfc21",
+   "rev": 1,
+   "status": "festgesetzt",
+   "artId": "sondernutzung",
+   "artName": "Sondernutzung Straße",
+   "datum": "2026-12-17",
+   "frist": "2026-12-31",
+   "aktenzeichen": "Az. 12-34",
+   "kassenzeichen": "4711/0815",
+   "empfaenger": {
+    "anrede": "Frau",
+    "name": "Erika Mustermann",
+    "zusatz": "",
+    "strasse": "Musterstraße 1",
+    "plz": "00000",
+    "ort": "Musterhausen",
+    "email": "erika@example.org",
+    "briefanrede": "Sehr geehrte Frau Mustermann,"
+   },
+   "felder": {
+    "zweck": "Gerüst",
+    "strasse": "Marktplatz",
+    "von": "2026-12-01",
+    "bis": "2026-12-09"
+   },
+   "mengen": {
+    "p1": {
+     "menge": "1"
+    },
+    "p2": {
+     "menge": "9"
+    }
+   },
+   "verlauf": [
+    {
+     "zeit": "2026-12-22T15:33:12.337Z",
+     "wer": "A. Amtsmann",
+     "was": "Festgesetzt"
+    }
+   ],
+   "geaendertAm": "2026-12-22T15:33:12.176Z",
+   "geaendertVon": "A. Amtsmann",
+   "lfd": 2,
+   "nummer": "2026-0002",
+   "summeCent": 6000,
+   "pdf": "Bescheid 2026-0002.pdf",
+   "sha256": "2aea9db38b56f412ad122f4e97911790184f0ca5618a0b0487a7a02b80eefa10",
+   "stand": {
+    "art": {
+     "schema": 1,
+     "rev": 1,
+     "briefkopfId": "musterhausen",
+     "nummernformat": "{{jahr}}-{{lfd}}",
+     "fristTage": "14",
+     "schriftgrad": "10.5",
+     "nullzeilen": false,
+     "rechtsbehelf": "Gegen diesen Bescheid kann innerhalb eines Monats nach seiner Bekanntgabe Klage beim Verwaltungsgericht Musterstadt, Gerichtsweg 1, 00000 Musterstadt, schriftlich oder zur Niederschrift des Urkundsbeamten der Geschäftsstelle erhoben werden.\n\nDie Klage kann auch als elektronisches Dokument nach Maßgabe des § 55a der Verwaltungsgerichtsordnung (VwGO) und der Elektronischer-Rechtsverkehr-Verordnung (ERVV) erhoben werden. Eine einfache E-Mail genügt nicht. Für Rechtsanwältinnen und Rechtsanwälte, Behörden und juristische Personen des öffentlichen Rechts gilt die Nutzungspflicht nach § 55d VwGO.",
+     "rechtsbehelfGeprueft": "",
+     "mails": [
+      {
+       "name": "An die Buchhaltung",
+       "an": "buchhaltung@musterhausen.example",
+       "cc": "",
+       "betreff": "{{bescheidart}} {{nummer}}, Kassenzeichen {{kassenzeichen}}",
+       "text": "Guten Tag,\n\nanbei der Gebührenbescheid {{nummer}} vom {{datum}} zur Sollstellung.\n\nEmpfänger: {{empfaenger_name}}\nBetrag: {{summe}}\nFällig am: {{frist}}\nKassenzeichen: {{kassenzeichen}}\n\nFreundliche Grüße\n{{bearbeiter}}"
+      },
+      {
+       "name": "An Empfänger",
+       "an": "{{empfaenger_email}}",
+       "cc": "",
+       "betreff": "Gebührenbescheid {{nummer}} der {{behoerde}}",
+       "text": "{{briefanrede}}\n\nanbei erhalten Sie den Gebührenbescheid {{nummer}} vom {{datum}}.\n\nFreundliche Grüße\n{{bearbeiter}}\n{{behoerde}}"
+      }
+     ],
+     "aktenzeichen": "",
+     "kassenzeichen": "",
+     "id": "sondernutzung",
+     "name": "Sondernutzung Straße",
+     "felder": [
+      {
+       "key": "zweck",
+       "label": "Zweck",
+       "typ": "auswahl",
+       "optionen": "Container, Gerüst, Umzug, Veranstaltung",
+       "pflicht": true,
+       "standard": "Container"
+      },
+      {
+       "key": "strasse",
+       "label": "Ort der Sondernutzung",
+       "typ": "text",
+       "pflicht": true,
+       "standard": ""
+      },
+      {
+       "key": "von",
+       "label": "Beginn",
+       "typ": "datum",
+       "pflicht": true,
+       "standard": ""
+      },
+      {
+       "key": "bis",
+       "label": "Ende",
+       "typ": "datum",
+       "pflicht": true,
+       "standard": ""
+      }
+     ],
+     "positionen": [
+      {
+       "key": "p1",
+       "gruppe": "",
+       "rechtsgrundlage": "",
+       "bezeichnung": "Verwaltungsgebühr für die Erlaubnis",
+       "satz": "35,00",
+       "satzMenge": "1",
+       "einheit": "Stück",
+       "takt": "0",
+       "vorgabe": "1"
+      },
+      {
+       "key": "p2",
+       "gruppe": "",
+       "rechtsgrundlage": "",
+       "bezeichnung": "Nutzung öffentlicher Verkehrsfläche",
+       "satz": "12,50",
+       "satzMenge": "7",
+       "einheit": "Tage",
+       "takt": "7",
+       "vorgabe": ""
+      }
+     ],
+     "text": "# Gebührenbescheid\n> für die Sondernutzung öffentlicher Verkehrsflächen\n\n{{briefanrede}}\n\nfür die Ihnen erlaubte Sondernutzung (Zweck: {{zweck}}) im Bereich {{strasse}} vom {{von}} bis zum {{bis}} werden nach der Sondernutzungssatzung der Gemeinde Musterhausen folgende Gebühren erhoben:\n\n{{gebuehrentabelle}}\n\nSomit ist von Ihnen eine Gebühr in Höhe von insgesamt **{{summe}}** zu entrichten, die hiermit festgesetzt wird. Der Betrag ist bis zum **{{frist}}** auf eines der unten genannten Konten der Gemeindekasse unter Angabe des folgenden Kassenzeichens zu überweisen:\n\n> **{{kassenzeichen}}**\n\n## Rechtsbehelfsbelehrung\n\n{{rechtsbehelf}}\n\nMit freundlichen Grüßen\nIm Auftrag\n\n\n\n{{bearbeiter}}",
+     "geaendertAm": "2026-12-22T15:33:11.926Z",
+     "geaendertVon": "A. Amtsmann"
+    },
+    "kopf": {
+     "schema": 1,
+     "rev": 1,
+     "id": "musterhausen",
+     "name": "Gemeinde Musterhausen",
+     "behoerde": "Gemeinde Musterhausen",
+     "ort": "Musterhausen",
+     "absenderzeile": "Gemeinde Musterhausen · Die Bürgermeisterin · Rathausplatz 1 · 00000 Musterhausen",
+     "kopftext": "",
+     "logoHoehe": "24",
+     "logoPosition": "rechts",
+     "infoblock": "Dienststelle: Ordnungsamt\nAktenzeichen: {{aktenzeichen}}\nAuskunft erteilt: {{bearbeiter}}\nZimmer Nr.: {{bearbeiter_zimmer}}\nTelefon: 00000/123-0\nDurchwahl: {{bearbeiter_durchwahl}}\nInternet: www.musterhausen.example\nE-Mail: {{bearbeiter_email}}",
+     "fusszeile": "Gemeindekasse Musterhausen:\nMusterbank | IBAN: DE00 0000 0000 0000 0000 01 | BIC: MUSTERXX001\nBeispielkasse | IBAN: DE00 0000 0000 0000 0000 02 | BIC: MUSTERXX002",
+     "geaendertAm": "2026-12-22T15:33:11.925Z",
+     "geaendertVon": "A. Amtsmann"
+    },
+    "person": {
+     "schema": 1,
+     "rev": 1,
+     "id": "amtsmann",
+     "name": "A. Amtsmann",
+     "zimmer": "007",
+     "durchwahl": "00000/123-45",
+     "email": "a.amtsmann@musterhausen.example",
+     "geaendertAm": "2026-12-22T15:33:11.926Z",
+     "geaendertVon": "A. Amtsmann"
+    }
+   }
+  },
+  {
+   "schema": 1,
+   "id": "5fd4ccd11b",
+   "rev": 1,
+   "status": "festgesetzt",
+   "artId": "akteneinsicht",
+   "artName": "Akteneinsicht und Kopien",
+   "datum": "2026-12-17",
+   "frist": "2026-12-31",
+   "aktenzeichen": "Az. 12-34",
+   "kassenzeichen": "4711/0815",
+   "empfaenger": {
+    "anrede": "Frau",
+    "name": "Erika Mustermann",
+    "zusatz": "",
+    "strasse": "Musterstraße 1",
+    "plz": "00000",
+    "ort": "Musterhausen",
+    "email": "erika@example.org",
+    "briefanrede": "Sehr geehrte Frau Mustermann,"
+   },
+   "felder": {
+    "vorgang": "Bauakte 12",
+    "antragsdatum": "2026-12-01"
+   },
+   "mengen": {
+    "p1": {
+     "menge": "47"
+    },
+    "p2": {
+     "menge": "37"
+    },
+    "p3": {
+     "menge": "3,45"
+    }
+   },
+   "verlauf": [
+    {
+     "zeit": "2026-12-22T15:33:12.508Z",
+     "wer": "A. Amtsmann",
+     "was": "Festgesetzt"
+    }
+   ],
+   "geaendertAm": "2026-12-22T15:33:12.338Z",
+   "geaendertVon": "A. Amtsmann",
+   "lfd": 3,
+   "nummer": "2026-0003",
+   "summeCent": 7795,
+   "pdf": "Bescheid 2026-0003.pdf",
+   "sha256": "1749949b95f14bea77674c3ad4fe9502b5214e3bfebc53c025b08265f51226b2",
+   "stand": {
+    "art": {
+     "schema": 1,
+     "rev": 1,
+     "briefkopfId": "musterhausen",
+     "nummernformat": "{{jahr}}-{{lfd}}",
+     "fristTage": "14",
+     "schriftgrad": "10.5",
+     "nullzeilen": false,
+     "rechtsbehelf": "Gegen diesen Bescheid kann innerhalb eines Monats nach seiner Bekanntgabe Klage beim Verwaltungsgericht Musterstadt, Gerichtsweg 1, 00000 Musterstadt, schriftlich oder zur Niederschrift des Urkundsbeamten der Geschäftsstelle erhoben werden.\n\nDie Klage kann auch als elektronisches Dokument nach Maßgabe des § 55a der Verwaltungsgerichtsordnung (VwGO) und der Elektronischer-Rechtsverkehr-Verordnung (ERVV) erhoben werden. Eine einfache E-Mail genügt nicht. Für Rechtsanwältinnen und Rechtsanwälte, Behörden und juristische Personen des öffentlichen Rechts gilt die Nutzungspflicht nach § 55d VwGO.",
+     "rechtsbehelfGeprueft": "",
+     "mails": [
+      {
+       "name": "An die Buchhaltung",
+       "an": "buchhaltung@musterhausen.example",
+       "cc": "",
+       "betreff": "{{bescheidart}} {{nummer}}, Kassenzeichen {{kassenzeichen}}",
+       "text": "Guten Tag,\n\nanbei der Gebührenbescheid {{nummer}} vom {{datum}} zur Sollstellung.\n\nEmpfänger: {{empfaenger_name}}\nBetrag: {{summe}}\nFällig am: {{frist}}\nKassenzeichen: {{kassenzeichen}}\n\nFreundliche Grüße\n{{bearbeiter}}"
+      },
+      {
+       "name": "An Empfänger",
+       "an": "{{empfaenger_email}}",
+       "cc": "",
+       "betreff": "Gebührenbescheid {{nummer}} der {{behoerde}}",
+       "text": "{{briefanrede}}\n\nanbei erhalten Sie den Gebührenbescheid {{nummer}} vom {{datum}}.\n\nFreundliche Grüße\n{{bearbeiter}}\n{{behoerde}}"
+      }
+     ],
+     "aktenzeichen": "",
+     "kassenzeichen": "",
+     "id": "akteneinsicht",
+     "name": "Akteneinsicht und Kopien",
+     "felder": [
+      {
+       "key": "vorgang",
+       "label": "Vorgang",
+       "typ": "text",
+       "pflicht": true,
+       "standard": ""
+      },
+      {
+       "key": "antragsdatum",
+       "label": "Antrag vom",
+       "typ": "datum",
+       "pflicht": true,
+       "standard": ""
+      }
+     ],
+     "positionen": [
+      {
+       "key": "p1",
+       "gruppe": "",
+       "rechtsgrundlage": "",
+       "bezeichnung": "Bearbeitung des Antrags",
+       "satz": "14,00",
+       "satzMenge": "15",
+       "einheit": "Min.",
+       "takt": "15",
+       "vorgabe": ""
+      },
+      {
+       "key": "p2",
+       "gruppe": "",
+       "rechtsgrundlage": "",
+       "bezeichnung": "Kopien DIN A4",
+       "satz": "0,50",
+       "satzMenge": "1",
+       "einheit": "Stück",
+       "takt": "0",
+       "vorgabe": ""
+      },
+      {
+       "key": "p3",
+       "gruppe": "",
+       "rechtsgrundlage": "",
+       "bezeichnung": "Auslagen",
+       "satz": "1,00",
+       "satzMenge": "1",
+       "einheit": "€",
+       "takt": "0",
+       "vorgabe": ""
+      }
+     ],
+     "text": "# Gebührenbescheid\n> für Akteneinsicht und Kopien\n\n{{briefanrede}}\n\nauf Ihren Antrag vom {{antragsdatum}} haben Sie Einsicht in den Vorgang „{{vorgang}}“ erhalten. Nach der Verwaltungsgebührensatzung der Gemeinde Musterhausen werden folgende Gebühren erhoben:\n\n{{gebuehrentabelle}}\n\nSomit ist von Ihnen eine Gebühr in Höhe von insgesamt **{{summe}}** zu entrichten, die hiermit festgesetzt wird. Der Betrag ist bis zum **{{frist}}** auf eines der unten genannten Konten der Gemeindekasse unter Angabe des folgenden Kassenzeichens zu überweisen:\n\n> **{{kassenzeichen}}**\n\n## Rechtsbehelfsbelehrung\n\n{{rechtsbehelf}}\n\nMit freundlichen Grüßen\nIm Auftrag\n\n\n\n{{bearbeiter}}",
+     "geaendertAm": "2026-12-22T15:33:11.927Z",
+     "geaendertVon": "A. Amtsmann"
+    },
+    "kopf": {
+     "schema": 1,
+     "rev": 1,
+     "id": "musterhausen",
+     "name": "Gemeinde Musterhausen",
+     "behoerde": "Gemeinde Musterhausen",
+     "ort": "Musterhausen",
+     "absenderzeile": "Gemeinde Musterhausen · Die Bürgermeisterin · Rathausplatz 1 · 00000 Musterhausen",
+     "kopftext": "",
+     "logoHoehe": "24",
+     "logoPosition": "rechts",
+     "infoblock": "Dienststelle: Ordnungsamt\nAktenzeichen: {{aktenzeichen}}\nAuskunft erteilt: {{bearbeiter}}\nZimmer Nr.: {{bearbeiter_zimmer}}\nTelefon: 00000/123-0\nDurchwahl: {{bearbeiter_durchwahl}}\nInternet: www.musterhausen.example\nE-Mail: {{bearbeiter_email}}",
+     "fusszeile": "Gemeindekasse Musterhausen:\nMusterbank | IBAN: DE00 0000 0000 0000 0000 01 | BIC: MUSTERXX001\nBeispielkasse | IBAN: DE00 0000 0000 0000 0000 02 | BIC: MUSTERXX002",
+     "geaendertAm": "2026-12-22T15:33:11.925Z",
+     "geaendertVon": "A. Amtsmann"
+    },
+    "person": {
+     "schema": 1,
+     "rev": 1,
+     "id": "amtsmann",
+     "name": "A. Amtsmann",
+     "zimmer": "007",
+     "durchwahl": "00000/123-45",
+     "email": "a.amtsmann@musterhausen.example",
+     "geaendertAm": "2026-12-22T15:33:11.926Z",
+     "geaendertVon": "A. Amtsmann"
+    }
+   }
+  }
+ ]
+}

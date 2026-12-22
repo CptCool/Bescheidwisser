@@ -55,11 +55,14 @@ Ich unterstütze Verwaltungen gern bei der Einrichtung, bei Briefköpfen und eig
 
 ## Entwicklung
 
-Kein Build, keine Abhängigkeiten. Tests mit Node 20 oder neuer:
+Kein Build, keine Abhängigkeiten. Vor jedem Update laufen die Tests (Node 22 oder neuer), auf GitHub automatisch:
 
 ```bash
-node tests/test.js
+node --test
 ```
+
+- [Bescheidtypen](docs/Bescheidtypen.md): welche Arten von Bescheiden das Tool abdeckt und wo es Lücken hat
+- [Testprozedur](docs/Testprozedur.md): was automatisch und was von Hand geprüft wird
 
 ## Lizenz
 
