@@ -1,0 +1,5 @@
+# Echte Daten gehören nie ins Repository
+/daten/
+*.pdf
+*.eml
+.DS_Store
